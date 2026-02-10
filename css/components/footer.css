@@ -1,7 +1,12 @@
 .footer {
-  background-color: #1e6091;
+  background-color: #01100Aff;
   padding: 20px 0;
   text-align: center;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
 }
 
 .footer li {
@@ -9,11 +14,23 @@
 }
 
 .footer a {
-  color: #99d98c;
+  color: #7B0B56ff;
   font-size: 40px;
+  transition: 0.3s ease;
 }
 
 .footer a:hover {
-  color: #6f9b66;
+  color: #1F5275ff;
   font-size: 40px;
 }
+
+.footer p {
+  color:#8DB4D8ff
+}
+
+
+/* --royal-plum: #7B0B56ff;
+--evergreen: #123329ff;
+--onyx: #01100Aff;
+--yale-blue: #1F5275ff;
+--sky-reflection: #8DB4D8ff; */

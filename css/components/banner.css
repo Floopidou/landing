@@ -18,13 +18,17 @@
   display: inline-block; /* element perceived as a box,
   and not as text, so its well aligned*/
   color: white;
-  background-color: #52b69a;
+  background-color: #7B0B56ff;
   font-weight: lighter;
   border-radius: 30px;
   padding: 12px 40px;
   transition: 0.3s ease;
+  border: 3px solid #7B0B56ff;
+  border-color: transparent;
 }
 
 .banner a:hover {
-  background-color: #66855f;
+  background-color: #01100Aff;
+  color: #7B0B56ff;
+  border-color: #7B0B56ff;
 }
