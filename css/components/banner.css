@@ -1,0 +1,30 @@
+.banner {
+  background-image: url(../../images/background.png);
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+}
+
+.banner h1 {
+  color: white;
+}
+
+.banner p {
+  color: white;
+  opacity: 0.7;
+}
+
+.banner a {
+  display: inline-block; /* element perceived as a box,
+  and not as text, so its well aligned*/
+  color: white;
+  background-color: #52b69a;
+  font-weight: lighter;
+  border-radius: 30px;
+  padding: 12px 40px;
+  transition: 0.3s ease;
+}
+
+.banner a:hover {
+  background-color: #66855f;
+}

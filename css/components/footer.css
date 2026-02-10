@@ -1,0 +1,19 @@
+.footer {
+  background-color: #1e6091;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.footer li {
+  display: inline;
+}
+
+.footer a {
+  color: #99d98c;
+  font-size: 40px;
+}
+
+.footer a:hover {
+  color: #6f9b66;
+  font-size: 40px;
+}
